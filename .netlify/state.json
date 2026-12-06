@@ -1,0 +1,21 @@
+{
+	"dbConnectionString": "postgres://postgres@localhost:53785/postgres",
+	"geolocation": {
+		"data": {
+			"city": "Dehradun",
+			"country": {
+				"code": "IN",
+				"name": "India"
+			},
+			"subdivision": {
+				"code": "UK",
+				"name": "Uttarakhand"
+			},
+			"timezone": "Asia/Kolkata",
+			"latitude": 30.3275,
+			"longitude": 78.0325,
+			"postalCode": "248001"
+		},
+		"timestamp": 1796596508554
+	}
+}
